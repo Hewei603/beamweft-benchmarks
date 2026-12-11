@@ -1,0 +1,28 @@
+{
+  "case": "05-uv-cascade-266nm",
+  "engine_version": "1.9.1",
+  "toolkit_version": "0.3.0",
+  "status": "completed",
+  "project_archive": "examples/05-uv-cascade-266nm/project.beamweft",
+  "project_sha256": "93ea450d3c55fdc23891312a2b2915abd41e26af1aa65723a0c65c06f38a0eb1",
+  "project_size_bytes": 665412,
+  "title": null,
+  "receivers": [
+    {
+      "uid": "stage04-receiver",
+      "wavelength_nm": 266.0,
+      "power_w": 4.318997075050532e-09,
+      "radii_mm": {
+        "tangential": 0.20033265454065058,
+        "sagittal": 0.1512790774487704
+      }
+    }
+  ],
+  "grid_convergence": {
+    "passed": true,
+    "max_relative_change": 6.00630188683639e-09,
+    "relative_tolerance": 0.02,
+    "fine_cells": 192,
+    "coarse_cells": 128
+  }
+}

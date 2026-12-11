@@ -1,0 +1,28 @@
+{
+  "case": "04-femtosecond-grating-cpa-800nm",
+  "engine_version": "1.9.1",
+  "toolkit_version": "0.3.0",
+  "status": "completed",
+  "project_archive": "examples/04-femtosecond-grating-cpa-800nm/project.beamweft",
+  "project_sha256": "65118471a647039d3e612340ae038ffc2c0246bb650ae9502ed1b0d2f026f664",
+  "project_size_bytes": 1546873,
+  "title": null,
+  "receivers": [
+    {
+      "uid": "stage05-receiver",
+      "wavelength_nm": 800.0,
+      "power_w": 23394.262764455278,
+      "radii_mm": {
+        "tangential": 0.24529772398286698,
+        "sagittal": 0.24529772398286703
+      }
+    }
+  ],
+  "grid_convergence": {
+    "passed": true,
+    "max_relative_change": 2.4021781860731933e-08,
+    "relative_tolerance": 0.02,
+    "fine_cells": 192,
+    "coarse_cells": 128
+  }
+}

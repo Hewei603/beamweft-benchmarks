@@ -1,0 +1,28 @@
+{
+  "case": "03-active-q-kgw-raman-1177nm",
+  "engine_version": "1.9.1",
+  "toolkit_version": "0.3.0",
+  "status": "completed",
+  "project_archive": "examples/03-active-q-kgw-raman-1177nm/project.beamweft",
+  "project_sha256": "e2e57a402330a2ac1e8264a608c283962a9325426aa3e0c02a8d0885012d1dfc",
+  "project_size_bytes": 1474729,
+  "title": null,
+  "receivers": [
+    {
+      "uid": "stage03-receiver",
+      "wavelength_nm": 1176.8172314357082,
+      "power_w": 670.1035699166385,
+      "radii_mm": {
+        "tangential": 0.16095352402917207,
+        "sagittal": 0.16095352402917207
+      }
+    }
+  ],
+  "grid_convergence": {
+    "passed": true,
+    "max_relative_change": 0.01800731220590518,
+    "relative_tolerance": 0.02,
+    "fine_cells": 192,
+    "coarse_cells": 128
+  }
+}

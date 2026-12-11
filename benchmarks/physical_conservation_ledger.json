@@ -1,0 +1,81 @@
+{
+  "schema_version": "beamweft-conservation-ledger.v1",
+  "engine_version": "1.9.1",
+  "verified_on": "Windows x64 (CPython 3.11.15 / 3.12.13 / 3.13.13 / 3.14.3)",
+  "analytical_cross_checks": {
+    "treacy_1969_single_pass": {
+      "description": "Single-pass parallel reflection grating pair at Littrow incidence",
+      "wavelength_nm": 830.0,
+      "separation_mm": 120.0,
+      "grooves_per_mm": 1250.0,
+      "diffraction_order": 1,
+      "littrow_incidence": true,
+      "beamweft_gdd_fs2": -303828.65059549623,
+      "reported_display_fs2": -303828.651,
+      "reported_relative_error": 7.77e-16
+    },
+    "gires_tournois_etalon_gdd": {
+      "wavelength_nm": 829.0,
+      "analytical_gdd_fs2": -128.979459437,
+      "beamweft_gdd_fs2": -128.979459328,
+      "reported_relative_error": 8.48e-10
+    },
+    "fused_silica_sellmeier_800nm": {
+      "wavelength_nm": 800.0,
+      "tested_wavelengths_nm": [480.0, 800.0, 1200.0, 1550.0, 2100.0],
+      "reference_method": "65-digit arbitrary-precision real-frequency differentiation of k(omega)",
+      "group_index_ng": 1.4671447553,
+      "gvd_fs2_per_mm": 36.16199816,
+      "tod_fs3_per_mm": 27.49726177
+    },
+    "kgw_raman_stokes_901": {
+      "pump_wavelength_nm": 1064.0,
+      "raman_shift_cm_inv": 901.0,
+      "polarization": "E || Nm (Np-cut)",
+      "expected_stokes_wavelength_nm": 1176.8172314357082,
+      "quantum_efficiency_limit": 0.9041336004596678
+    },
+    "lbo_355nm_thg_photon_ratio": {
+      "fundamental_nm": 1064.0,
+      "second_harmonic_nm": 532.0,
+      "third_harmonic_nm": 354.6666666666667,
+      "ideal_shg_energy_fraction_for_1to1_photons": 0.6666666666666666
+    }
+  },
+  "thermo_optical_38w_fixed_point": [
+    {
+      "cavity": "plano-concave",
+      "m2": 4.30953,
+      "fixed_point_residual": 3.47e-11,
+      "final_basis_refinement_change_percent": 0.482,
+      "criterion_percent": 0.5,
+      "passed": true
+    },
+    {
+      "cavity": "concave-plano",
+      "m2": 18.33628,
+      "fixed_point_residual": 1.27e-13,
+      "final_basis_refinement_change_percent": 0.394,
+      "criterion_percent": 0.5,
+      "passed": true
+    },
+    {
+      "cavity": "v-folded",
+      "m2": 2.59387,
+      "fixed_point_residual": 3.47e-15,
+      "final_basis_refinement_change_percent": 0.183,
+      "criterion_percent": 0.5,
+      "passed": true
+    },
+    {
+      "cavity": "strongly-truncated-hard-aperture",
+      "m2": null,
+      "status": "unconverged_preserved",
+      "note": "Ideal step hard-edge aperture yields divergent angular second moment; BeamWeft refuses to report a fake converged M^2 unless an explicit finite soft-edge transition width is specified."
+    }
+  ],
+  "upstream_oracles": {
+    "rezonator2_script_url": "https://github.com/orion-project/rezonator2/blob/aa7e52725da5826eddd1891aee2e308e9390ba3e/calc/rezonator.py",
+    "rezonator2_script_sha256": "0b08874295e71b541dce3c26fce62bc624ec1786ee86c5a13c2c4aeda8067f40"
+  }
+}

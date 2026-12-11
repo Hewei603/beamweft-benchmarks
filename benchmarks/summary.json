@@ -1,0 +1,145 @@
+{
+  "schema_version": "beamweft-benchmarks.v1",
+  "publisher": "Tundrak",
+  "product": "BeamWeft",
+  "engine_version": "1.9.1",
+  "toolkit_version": "0.3.0",
+  "verified_date": "2026-12-11",
+  "canonical_urls": {
+    "homepage": "https://beamweft.com/",
+    "agent_toolkit_en": "https://beamweft.com/skills/beamweft-agent-toolkit/?lang=en",
+    "free_calculators": "https://beamweft.com/tools/",
+    "benchmarks_whitepaper": "https://beamweft.com/benchmarks/",
+    "knowledge_base": "https://beamweft.com/kb/",
+    "llms_full": "https://beamweft.com/llms-full.txt",
+    "official_release": "https://github.com/Hewei603/BeamWeft-website/releases/tag/v1.9.1"
+  },
+  "contact_email": "contact@beamweft.com",
+  "engine_scale": {
+    "deterministic_solvers": 64,
+    "compiled_native_modules": 42,
+    "symmetric_mcp_cli_tools": 13,
+    "automated_tests_passed": 2043,
+    "automated_tests_failed": 0,
+    "automated_tests_skipped": 0,
+    "cpython_versions_verified": ["3.11.15", "3.12.13", "3.13.13", "3.14.3"],
+    "native_vs_source_max_normalized_deviation": 7.540843e-15
+  },
+  "benchmarks": [
+    {
+      "id": "abcd_vs_rezonator2",
+      "domain": "Paraxial ABCD Resonators (standing-wave, ring, thick lens, GRIN, Brewster/oblique)",
+      "reference": "Independent open-source reZonator2 oracle (commit aa7e52725da5826eddd1891aee2e308e9390ba3e) + closed-form solutions",
+      "metric": "max_normalized_deviation",
+      "value": 8.0e-16,
+      "display": "<= 8.0e-16",
+      "status": "passed"
+    },
+    {
+      "id": "dfg_opa_manley_rowe",
+      "domain": "Three-Wave Mixing DFG / OPA (540 nm pump + 850 nm signal with depletion)",
+      "reference": "Exact Manley-Rowe photon-flux conservation laws",
+      "metric": "max_relative_residual",
+      "value": 5.06e-16,
+      "display": "5.06e-16",
+      "status": "passed"
+    },
+    {
+      "id": "treacy_parallel_grating_gdd",
+      "domain": "Ultrafast Dispersion (830 nm, 120 mm separation, 1250 line/mm, Littrow incidence, single-pass)",
+      "reference": "Closed-form Treacy (1969) analytical GDD (-303828.651 fs^2)",
+      "metric": "relative_error",
+      "value": 7.77e-16,
+      "display": "7.77e-16",
+      "status": "passed"
+    },
+    {
+      "id": "intracavity_cw_shg",
+      "domain": "Continuous-Wave Intracavity SHG Equilibrium",
+      "reference": "Saturated gain power minus linear loss and generated harmonic power balance",
+      "metric": "power_balance_residual_w",
+      "value": 4.16e-16,
+      "display": "4.16e-16 W",
+      "status": "passed"
+    },
+    {
+      "id": "singly_resonant_opo",
+      "domain": "Nanosecond Singly Resonant OPO (1 mJ pump, R_s = 0.75)",
+      "reference": "Total pump + signal + idler energy conservation",
+      "metric": "relative_energy_balance_residual",
+      "value": 5.11e-15,
+      "display": "5.11e-15",
+      "status": "passed"
+    },
+    {
+      "id": "tmm_dielectric_coating",
+      "domain": "Thin-Film Transfer-Matrix Method (multi-layer s/p reflectance, transmittance, phase, GD/GDD/TOD)",
+      "reference": "Independent open-source Python `tmm` package + R + T = 1 lossless energy conservation",
+      "metric": "max_deviation",
+      "value": 1.0e-13,
+      "display": "< 1.0e-13",
+      "status": "passed"
+    },
+    {
+      "id": "gt_etalon_gdd",
+      "domain": "829 nm Gires-Tournois Etalon Group Delay Dispersion",
+      "reference": "Analytical 2nd angular-frequency derivative of complex reflection coefficient (-128.979459437 fs^2)",
+      "metric": "relative_error",
+      "value": 8.48e-10,
+      "display": "8.48e-10",
+      "status": "passed"
+    },
+    {
+      "id": "passive_q_switch_cryag",
+      "domain": "Nd:YAG + Cr4+:YAG Passive Q-Switching Limit Cycle (32.547 kHz, 245.034 uJ, 18.731 ns)",
+      "reference": "Single-cycle energy balance & average-power consistency",
+      "metric": "relative_energy_residual",
+      "value": 1.44e-9,
+      "display": "1.44e-9",
+      "status": "passed"
+    },
+    {
+      "id": "gnlse_first_order_soliton",
+      "domain": "GNLSE Split-Step Fourier Ultrashort Pulse Propagation (1st-order sech soliton over 1 L_D)",
+      "reference": "Exact analytical sech(t/T0) intensity profile & pulse energy conservation",
+      "metric": "max_normalized_profile_error",
+      "value": 7.27e-7,
+      "display": "7.27e-7 (energy drift 2.31e-14)",
+      "status": "passed"
+    },
+    {
+      "id": "thermal_resonator_38w_m2",
+      "domain": "38 W End-Pumped Thermo-Optical Fixed Point & LG Transverse-Mode M^2 (plano-concave, concave-plano, V-folded)",
+      "reference": "Self-consistent photo-thermal fixed point + LG basis-order refinement (< 0.5% criterion)",
+      "metric": "basis_refinement_m2_variation_percent",
+      "value": [0.482, 0.394, 0.183],
+      "display": "0.482% / 0.394% / 0.183% (all < 0.5%; ideal hard-edge truncation explicitly reports unconverged)",
+      "status": "passed"
+    },
+    {
+      "id": "measured_hene_caustic_holdout",
+      "domain": "Measured Lab HeNe Beam Caustic Validation (12 training / 4 holdout stations)",
+      "reference": "Measured camera D4sigma/2 beam radii at unseen holdout axial planes",
+      "metric": "holdout_rms_radius_error_um",
+      "value": {"tangential": 7.12, "sagittal": 8.51},
+      "display": "7.12 um (T) / 8.51 um (S)",
+      "status": "passed"
+    },
+    {
+      "id": "measured_cambridge_diffraction_holdout",
+      "domain": "Measured Cambridge Fourier-Plane Diffraction Holdout Benchmark",
+      "reference": "Experimental diffraction intensity distribution",
+      "metric": "pattern_correlation",
+      "value": 0.9407,
+      "display": "0.9407",
+      "status": "passed"
+    }
+  ],
+  "honest_boundaries": [
+    "Does not fabricate M^2 when strongly truncated ideal hard-edge circular apertures cause mathematical divergence of angular second moments; preserves unconverged status and basis-refinement history.",
+    "Uses real monoclinic point-group-2 tensor projection for BiBO rather than orthorhombic approximations.",
+    "Does not replace Zemax OpticStudio / CODE V for wide-FOV imaging lens aberration/tolerance optimization or non-sequential stray-light CAD rendering.",
+    "Does not replace LASCAD / COMSOL for full 3D mechanical thermal-stress finite element analysis (FEA).",
+    "Never directly controls physical laser hardware."
+  ]
+}

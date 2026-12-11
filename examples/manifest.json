@@ -1,0 +1,151 @@
+{
+  "engine_version": "1.9.1",
+  "toolkit_version": "0.3.0",
+  "examples": [
+    {
+      "case": "01-gaussian-focusing-baseline",
+      "engine_version": "1.9.1",
+      "toolkit_version": "0.3.0",
+      "status": "completed",
+      "project_archive": "examples/01-gaussian-focusing-baseline/project.beamweft",
+      "project_sha256": "bfc8421e7f3eb9e3276077af10e9ec9a9c54b04c7c7f3694fb197614ae04ada7",
+      "project_size_bytes": 15096,
+      "mode": "single_pass",
+      "wavelength_nm": 780.0,
+      "tangential_output": {
+        "z_mm": 145.0,
+        "radius_mm": 0.2556354533915763,
+        "curvature_mm": 41.34150410595837,
+        "q_real_mm": 40.34614518234817,
+        "q_imag_mm": 6.337104673312805,
+        "n": 1
+      },
+      "tangential_waists": [
+        {
+          "z_mm": 0.0,
+          "radius_mm": 0.5,
+          "rayleigh_length_mm": 1006.9207223044209,
+          "segment": "Input to lens"
+        },
+        {
+          "z_mm": 104.65385481765183,
+          "radius_mm": 0.039665944996831154,
+          "rayleigh_length_mm": 6.337104673312805,
+          "segment": "Lens to detector"
+        }
+      ]
+    },
+    {
+      "case": "02-folded-cw-cavity",
+      "engine_version": "1.9.1",
+      "toolkit_version": "0.3.0",
+      "status": "completed",
+      "project_archive": "examples/02-folded-cw-cavity/project.beamweft",
+      "project_sha256": "61a20623672adcc8f1fe12085fa50d83e16eb39c33e9692104a8ff534fb67c63",
+      "project_size_bytes": 683113,
+      "title": null,
+      "receivers": [
+        {
+          "uid": "stage02-receiver",
+          "wavelength_nm": 1064.0,
+          "power_w": 13.685286227263571,
+          "radii_mm": {
+            "tangential": 0.09469869852524329,
+            "sagittal": 0.0946986985252433
+          }
+        }
+      ],
+      "grid_convergence": {
+        "passed": true,
+        "max_relative_change": 3.615059908819381e-08,
+        "relative_tolerance": 0.02,
+        "fine_cells": 192,
+        "coarse_cells": 128
+      }
+    },
+    {
+      "case": "03-active-q-kgw-raman-1177nm",
+      "engine_version": "1.9.1",
+      "toolkit_version": "0.3.0",
+      "status": "completed",
+      "project_archive": "examples/03-active-q-kgw-raman-1177nm/project.beamweft",
+      "project_sha256": "e2e57a402330a2ac1e8264a608c283962a9325426aa3e0c02a8d0885012d1dfc",
+      "project_size_bytes": 1474729,
+      "title": null,
+      "receivers": [
+        {
+          "uid": "stage03-receiver",
+          "wavelength_nm": 1176.8172314357082,
+          "power_w": 670.1035699166385,
+          "radii_mm": {
+            "tangential": 0.16095352402917207,
+            "sagittal": 0.16095352402917207
+          }
+        }
+      ],
+      "grid_convergence": {
+        "passed": true,
+        "max_relative_change": 0.01800731220590518,
+        "relative_tolerance": 0.02,
+        "fine_cells": 192,
+        "coarse_cells": 128
+      }
+    },
+    {
+      "case": "04-femtosecond-grating-cpa-800nm",
+      "engine_version": "1.9.1",
+      "toolkit_version": "0.3.0",
+      "status": "completed",
+      "project_archive": "examples/04-femtosecond-grating-cpa-800nm/project.beamweft",
+      "project_sha256": "65118471a647039d3e612340ae038ffc2c0246bb650ae9502ed1b0d2f026f664",
+      "project_size_bytes": 1546873,
+      "title": null,
+      "receivers": [
+        {
+          "uid": "stage05-receiver",
+          "wavelength_nm": 800.0,
+          "power_w": 23394.262764455278,
+          "radii_mm": {
+            "tangential": 0.24529772398286698,
+            "sagittal": 0.24529772398286703
+          }
+        }
+      ],
+      "grid_convergence": {
+        "passed": true,
+        "max_relative_change": 2.4021781860731933e-08,
+        "relative_tolerance": 0.02,
+        "fine_cells": 192,
+        "coarse_cells": 128
+      }
+    },
+    {
+      "case": "05-uv-cascade-266nm",
+      "engine_version": "1.9.1",
+      "toolkit_version": "0.3.0",
+      "status": "completed",
+      "project_archive": "examples/05-uv-cascade-266nm/project.beamweft",
+      "project_sha256": "93ea450d3c55fdc23891312a2b2915abd41e26af1aa65723a0c65c06f38a0eb1",
+      "project_size_bytes": 665412,
+      "title": null,
+      "receivers": [
+        {
+          "uid": "stage04-receiver",
+          "wavelength_nm": 266.0,
+          "power_w": 4.318997075050532e-09,
+          "radii_mm": {
+            "tangential": 0.20033265454065058,
+            "sagittal": 0.1512790774487704
+          }
+        }
+      ],
+      "grid_convergence": {
+        "passed": true,
+        "max_relative_change": 6.00630188683639e-09,
+        "relative_tolerance": 0.02,
+        "fine_cells": 192,
+        "coarse_cells": 128
+      }
+    }
+  ]
+}

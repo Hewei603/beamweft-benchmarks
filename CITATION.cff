@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "BeamWeft Public Physics Verification Benchmarks & Example Archives"
+message: "If you use these verification datasets, analytical cross-checks, or desensitized `.beamweft` laser system examples in research or engineering work, please cite this repository."
+type: dataset
+authors:
+  - name: "Tundrak (BeamWeft)"
+    website: "https://beamweft.com/"
+    email: "contact@beamweft.com"
+version: "1.9.1"
+date-released: "2026-12-11"
+url: "https://beamweft.com/benchmarks/"
+repository-code: "https://github.com/Hewei603/beamweft-benchmarks"
+license: MIT
+keywords:
+  - laser-physics
+  - optical-resonator
+  - abcd-matrix
+  - thermal-lensing
+  - nonlinear-optics
+  - stimulated-raman-scattering
+  - chirped-pulse-amplification
+  - thin-film-tmm
+  - fresnel-diffraction
+  - mcp-server
+  - beamweft
+abstract: "Public, source-free numerical verification ledger, analytical cross-check scripts, and desensitized `.beamweft` laser simulation archives for BeamWeft v1.9.1 (64 deterministic double-precision solvers, 13 symmetric MCP/CLI tools). Covers paraxial ABCD cavities vs reZonator2 (<= 8e-16), DFG/OPA Manley-Rowe photon-flux conservation (5.06e-16), passive Cr:YAG Q-switching (1.44e-9), GNLSE first-order soliton propagation (7.27e-7), 38 W thermo-optical M² convergence (< 0.5%), TMM dielectric coatings (< 1e-13), and measured HeNe caustic holdout validation (7.12/8.51 um RMS)."

@@ -1,0 +1,82 @@
+{
+  "system": {
+    "mode": "single_pass",
+    "wavelength_nm": 780.0,
+    "elements": [
+      {
+        "uid": "4268e423-6843-462b-8e03-09fb3c374628",
+        "component_origin": null,
+        "medium_role": null,
+        "name": "Input to lens",
+        "kind": "space",
+        "length_mm": 25.0,
+        "n": 1,
+        "focal_mm": null,
+        "radius_mm": null,
+        "aoi_deg": 0,
+        "brewster": false,
+        "substrate_n": null,
+        "front_radius_mm": null,
+        "back_radius_mm": null,
+        "gradient_per_mm": 0,
+        "matrix_t": null,
+        "matrix_s": null
+      },
+      {
+        "uid": "36410cef-f18d-4028-abca-72f8f4cb93c1",
+        "component_origin": null,
+        "medium_role": null,
+        "name": "Converging lens",
+        "kind": "lens",
+        "length_mm": 0,
+        "n": 1,
+        "focal_mm": 80.0,
+        "radius_mm": null,
+        "aoi_deg": 0,
+        "brewster": false,
+        "substrate_n": null,
+        "front_radius_mm": null,
+        "back_radius_mm": null,
+        "gradient_per_mm": 0,
+        "matrix_t": null,
+        "matrix_s": null
+      },
+      {
+        "uid": "de4db3f8-a8f8-42a7-a093-12baf3f4fda0",
+        "component_origin": null,
+        "medium_role": null,
+        "name": "Lens to detector",
+        "kind": "space",
+        "length_mm": 120.0,
+        "n": 1,
+        "focal_mm": null,
+        "radius_mm": null,
+        "aoi_deg": 0,
+        "brewster": false,
+        "substrate_n": null,
+        "front_radius_mm": null,
+        "back_radius_mm": null,
+        "gradient_per_mm": 0,
+        "matrix_t": null,
+        "matrix_s": null
+      }
+    ],
+    "input_radius_mm": 0.5,
+    "input_curvature_mm": null,
+    "samples_per_segment": 60,
+    "beam_quality_m2": 1
+  },
+  "network": null,
+  "single_pass_power": null,
+  "incident_paths": [],
+  "observation_planes": [],
+  "title": "Gaussian beam through a thin lens",
+  "parts": [],
+  "assemblies": [],
+  "assumptions": [
+    "Synthetic reference, not an experimental measurement.",
+    "Monochromatic paraxial fundamental Gaussian beam at a waist in air."
+  ],
+  "notes": "",
+  "component_context": {}
+}

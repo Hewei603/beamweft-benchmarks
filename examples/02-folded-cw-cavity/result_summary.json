@@ -1,0 +1,28 @@
+{
+  "case": "02-folded-cw-cavity",
+  "engine_version": "1.9.1",
+  "toolkit_version": "0.3.0",
+  "status": "completed",
+  "project_archive": "examples/02-folded-cw-cavity/project.beamweft",
+  "project_sha256": "61a20623672adcc8f1fe12085fa50d83e16eb39c33e9692104a8ff534fb67c63",
+  "project_size_bytes": 683113,
+  "title": null,
+  "receivers": [
+    {
+      "uid": "stage02-receiver",
+      "wavelength_nm": 1064.0,
+      "power_w": 13.685286227263571,
+      "radii_mm": {
+        "tangential": 0.09469869852524329,
+        "sagittal": 0.0946986985252433
+      }
+    }
+  ],
+  "grid_convergence": {
+    "passed": true,
+    "max_relative_change": 3.615059908819381e-08,
+    "relative_tolerance": 0.02,
+    "fine_cells": 192,
+    "coarse_cells": 128
+  }
+}
